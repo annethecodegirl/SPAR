@@ -5,7 +5,7 @@
 **Anushka Mukherjee** · Halle Institute for Economic Research (IWH)  
 [SPAR](https://sparai.org/) Fall 2026 · Mentor: Pavel Kocourek
 
-[Read the final report (PDF)](final-report/Anushka_Mukherjee_SPAR_Fall_2026.pdf) · [Explore the dashboard](https://aifiscaldashboard.vercel.app/research-germany?scenario=iab-duration-baseline-v1#nx-study-comparison) · [Download the LaTeX source and replication files (ZIP)](https://raw.githubusercontent.com/annethecodegirl/SPAR/main/final-report/Anushka_Mukherjee_SPAR_Fall_2026_Source_and_Replication_v3.zip)
+[Read the final report (PDF)](final-report/Anushka_Mukherjee_SPAR_Fall_2026.pdf) · [Explore the dashboard](https://aifiscaldashboard.vercel.app/research-germany?scenario=iab-duration-baseline-v1#nx-study-comparison) · [Download the LaTeX source and replication files (ZIP)](https://raw.githubusercontent.com/annethecodegirl/SPAR/main/final-report/Anushka_Mukherjee_SPAR_Fall_2026_Source_and_Replication_v4.zip)
 
 **How many workers could lose their jobs as AI spreads through German workplaces, and what would that mean for public finances?** In the main scenario, 1.61 million workers leave their starting jobs over ten years. Faster adoption brings that same number of displacements forward by five years, to the end of 2030.
 
@@ -35,7 +35,7 @@ For budget planning, the employment gap in 2035 alone leaves three questions ope
 
 ## Reproduce the results
 
-1. Download and extract the [source and replication ZIP](https://raw.githubusercontent.com/annethecodegirl/SPAR/main/final-report/Anushka_Mukherjee_SPAR_Fall_2026_Source_and_Replication_v3.zip).
+1. Download and extract the [source and replication ZIP](https://raw.githubusercontent.com/annethecodegirl/SPAR/main/final-report/Anushka_Mukherjee_SPAR_Fall_2026_Source_and_Replication_v4.zip).
 2. Extract `SPAR_Germany_Replication_2026-12-14.zip` inside it. Open a terminal in the folder containing the two scripts.
 3. Run the following commands with Node.js 20 or later. No additional packages or network access are required.
 
