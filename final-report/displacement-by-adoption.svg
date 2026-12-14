@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="402" viewBox="0 0 1060 402" role="img" aria-labelledby="title description">
+<title id="title">Cumulative workers displaced in Germany, 2026–2035</title>
+<desc id="description">The faster adoption scenario reaches 1.61 million workers displaced by 2030, five years before the main scenario. By 2035, the slower, main and faster scenarios reach 0.97, 1.61 and 2.12 million respectively.</desc>
+<rect width="1060" height="402" rx="14" fill="#f7fafc"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#43576a">
+<text x="30" y="33" font-weight="bold" font-size="19" fill="#18374e">Cumulative workers displaced (millions)</text>
+<path d="M78 330H838" stroke="#cddbe3"/><text x="62" y="336" text-anchor="end">0.0</text>
+<path d="M78 268H838" stroke="#cddbe3"/><text x="62" y="274" text-anchor="end">0.5</text>
+<path d="M78 206H838" stroke="#cddbe3"/><text x="62" y="212" text-anchor="end">1.0</text>
+<path d="M78 144H838" stroke="#cddbe3"/><text x="62" y="150" text-anchor="end">1.5</text>
+<path d="M78 82H838" stroke="#cddbe3"/><text x="62" y="88" text-anchor="end">2.0</text>
+<text x="78" y="362" text-anchor="middle">2025</text>
+<text x="154" y="362" text-anchor="middle">2026</text>
+<text x="230" y="362" text-anchor="middle">2027</text>
+<text x="306" y="362" text-anchor="middle">2028</text>
+<text x="382" y="362" text-anchor="middle">2029</text>
+<text x="458" y="362" text-anchor="middle">2030</text>
+<text x="534" y="362" text-anchor="middle">2031</text>
+<text x="610" y="362" text-anchor="middle">2032</text>
+<text x="686" y="362" text-anchor="middle">2033</text>
+<text x="762" y="362" text-anchor="middle">2034</text>
+<text x="838" y="362" text-anchor="middle">2035</text>
+<path d="M458 130.21H838" stroke="#7b96a9" stroke-dasharray="4 5" stroke-width="2"/>
+<text x="635" y="121" text-anchor="middle" fill="#385771" font-size="16" font-weight="bold">5 years earlier</text>
+<g fill="#785221"><polyline points="78,330 154,314.8 230,300.41 306,286.78 382,273.88 458,261.66 534,250.09 610,239.13 686,228.74 762,218.9 838,209.57" fill="none" stroke="#785221" stroke-width="4" stroke-dasharray="9 5"/>
+<circle cx="154" cy="314.8" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="230" cy="300.41" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="306" cy="286.78" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="382" cy="273.88" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="458" cy="261.66" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="534" cy="250.09" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="610" cy="239.13" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="686" cy="228.74" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="762" cy="218.9" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="838" cy="209.57" r="4.2" stroke="#f7fafc" stroke-width="1.5"/>
+<text x="858" y="215.57" font-weight="bold" font-size="19">Slower  0.97m</text></g>
+<g fill="#24557b"><polyline points="78,330 154,297.97 230,269.53 306,244.26 382,221.79 458,201.8 534,184 610,168.15 686,154.03 762,141.44 838,130.21" fill="none" stroke="#24557b" stroke-width="4" />
+<circle cx="154" cy="297.97" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="230" cy="269.53" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="306" cy="244.26" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="382" cy="221.79" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="458" cy="201.8" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="534" cy="184" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="610" cy="168.15" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="686" cy="154.03" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="762" cy="141.44" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="838" cy="130.21" r="7" stroke="#f7fafc" stroke-width="1.5"/>
+<text x="858" y="136.21" font-weight="bold" font-size="19">Main  1.61m</text></g>
+<g fill="#007560"><polyline points="78,330 154,269.53 230,221.79 306,184 382,154.03 458,130.21 534,111.27 610,96.17 686,84.14 762,74.54 838,66.88" fill="none" stroke="#007560" stroke-width="4" />
+<circle cx="154" cy="269.53" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="230" cy="221.79" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="306" cy="184" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="382" cy="154.03" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="458" cy="130.21" r="7" stroke="#f7fafc" stroke-width="1.5"/><circle cx="534" cy="111.27" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="610" cy="96.17" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="686" cy="84.14" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="762" cy="74.54" r="4.2" stroke="#f7fafc" stroke-width="1.5"/><circle cx="838" cy="66.88" r="4.2" stroke="#f7fafc" stroke-width="1.5"/>
+<text x="858" y="72.88" font-weight="bold" font-size="19">Faster  2.12m</text></g>
+<text x="78" y="387" font-size="14">Each worker is counted once, including those who move directly to another job.</text>
+</g></svg>

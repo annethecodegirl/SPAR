@@ -1,238 +1,55 @@
-# SPAR LaTeX Report Template
+# The fiscal costs of AI-related job displacement in Germany
 
-A LaTeX template for [SPAR](https://sparai.org) (Supervised Program for Alignment Research) participants. This template supports the full research workflow: from midterm and final reports during the program to potentially converting your work into an arXiv preprint afterwards.
+*A calibrated scenario analysis, 2026–2035*
 
-## Quick Start
+**Anushka Mukherjee** · Halle Institute for Economic Research (IWH)  
+[SPAR](https://sparai.org/) Fall 2026 · Mentor: Pavel Kocourek
 
-### Getting Started with Overleaf (Recommended)
+[Read the final report (PDF)](final-report/Anushka_Mukherjee_SPAR_Fall_2026.pdf) · [Explore the dashboard](https://aifiscaldashboard.vercel.app/research-germany?scenario=iab-duration-baseline-v1#nx-study-comparison) · [Download the LaTeX source and replication files (ZIP)](https://raw.githubusercontent.com/annethecodegirl/SPAR/9f68dbb0a2caea827a269412074d49746de4a7a4/final-report/Anushka_Mukherjee_SPAR_Fall_2026_Source_and_Replication_v2.zip)
 
-Most SPAR participants use [Overleaf](https://www.overleaf.com), a free online LaTeX editor that requires no installation.
+**How many workers could lose their jobs as AI spreads through German workplaces, and what would that mean for public finances?** In the main scenario, 1.61 million workers leave their starting jobs over ten years. Faster adoption brings that same number of displacements forward by five years, to the end of 2030.
 
-**To use this template on Overleaf:**
+![Cumulative displacement across three adoption paths. Under faster adoption, displacement reaches 1.61 million workers in 2030. The main path reaches that level in 2035.](final-report/displacement-by-adoption.svg)
 
-1. Download this repository as a ZIP file
-2. Go to [Overleaf](https://www.overleaf.com) and create a free account (or log in)
-3. Click "New Project" → "Upload Project"
-4. Upload the ZIP file
-5. Overleaf will automatically compile your document
+## How the pace of adoption changes the results
 
-**That's it!** Overleaf handles all the compilation, bibliography generation, and package management automatically. Just edit `report.tex` and your changes will be reflected in the PDF preview.
+The model follows 34.84 million employees covered by social insurance in 14 industries. It holds AI capabilities constant and compares three adoption paths with a reference case in which workplace AI adoption stays at its 2025 level. These are conditional simulations. The model excludes productivity gains and job creation elsewhere in the economy.
 
-### Local Compilation (Optional)
+| Adoption path | Employees at AI-using workplaces in 2035 | Workers displaced over 2026–2035 | Additional fiscal cost |
+|:---|---:|---:|---:|
+| Slower | 64.1% | 971,227 | €29.86 billion |
+| **Main** | **80.3%** | **1,611,176** | **€52.67 billion** |
+| Faster | 93.6% | 2,121,943 | €75.80 billion |
 
-If you prefer to work locally, see the [Local Setup](#local-setup) section at the end of this document.
+*Source: Table 1 of the report. Costs include additional public spending and lost tax and social contribution receipts, in undiscounted 2024 euros.*
 
-## Using the Template
+Manufacturing, trade and business services account for about **45% of displacement** on the main path. Each worker can lose their starting job only once. The model assumes half move directly to another job and half enter unemployment.
 
-### 1. Set Report Mode
+## Why unemployment duration matters
 
-The template has three modes that correspond to different stages of the program:
+In the main scenario, €34.86 billion of the €50.83 billion in unemployment costs accrues after the first year of a spell. A further €1.84 billion in lost receipts comes from lower pay after re-employment. The model assumes a 15% pay cut for six months for workers returning from unemployment.
 
-```latex
-\documentclass[midterm]{sparreport}  % Options: midterm | final | arxiv
+The [dashboard comparison](https://aifiscaldashboard.vercel.app/research-germany?scenario=iab-duration-baseline-v1#nx-study-comparison) holds monthly unemployment entries fixed. Raising the monthly job-finding rate from 5.65% to 6.65% during the first year of each spell lowers the ten-year total from **€52.67 billion to €47.79 billion**. Both scenarios assume a monthly rate of 1.30% from month 13 onward.
+
+For budget planning, the employment gap in 2035 alone leaves three questions open. How many workers enter unemployment each year? How long do they stay out of work? What do they earn when they return?
+
+## Reproduce the results
+
+1. Download and extract the [source and replication ZIP](https://raw.githubusercontent.com/annethecodegirl/SPAR/9f68dbb0a2caea827a269412074d49746de4a7a4/final-report/Anushka_Mukherjee_SPAR_Fall_2026_Source_and_Replication_v2.zip).
+2. Extract `SPAR_Germany_Replication_2026-12-14.zip` inside it. Open a terminal in the folder containing the two scripts.
+3. Run the following commands with Node.js 20 or later. No additional packages or network access are required.
+
+```sh
+node reproduce.cjs
+node reproduce-adoption.cjs
 ```
 
-**Choose the appropriate mode:**
+The first command verifies the seven archived model files and prints the job-finding comparison for Table 2. The second writes `verified-adoption-results.json` with the adoption scenarios for Table 1 and the industry ranking. Compare both outputs with the files in `results/`.
 
-- **`midterm`** - For your mid-program report, submitted for review by mentors and coordinators
-- **`final`** - For your end-of-program report, marking the completion of your SPAR project
-- **`arxiv`** - For converting your final report into a preprint for public release on arXiv
+The chart above sums the annual displacements in `tmp/spar-figure-2-annual-displacement.json` from the outer ZIP. Figure 1 in the report shows the annual counts.
 
-### 2. Fill in Metadata
+## Report source
 
-```latex
-% Title (prefix added automatically based on mode)
-\title{Your Report Title Here}
+The [final-report folder](final-report/) contains the PDF, chart and source archive. To edit the report, use `main.tex` in the outer ZIP with `germany-map.pdf` beside it. Compile twice with LuaLaTeX or XeLaTeX. The archive’s `README.txt` also explains how to reproduce the PDF layout with Python.
 
-% Authors
-% For SPAR reports: List yourself and your mentor(s)
-% For arXiv: List all co-authors
-% Authors are displayed horizontally, wrapping to new lines as needed
-\author{
-  \textbf{Your Name}\\
-  \texttt{your.email@example.com}\\
-  Your Institution  % Optional but recommended for arXiv mode
-  \and
-  \textbf{Mentor Name}\\
-  \texttt{mentor@example.org}\\
-  Mentor Institution
-  % Add more authors with \and as needed
-}
-
-% SPAR round (automatically hidden in arxiv mode)
-\sparround{Fall 2025}
-```
-
-### 3. Write Your Content
-
-See the outline in the mentee guide for suggested sections and word lengths.
-
-### 4. Add Keywords (Optional but Recommended)
-
-After your abstract, add keywords to help readers find your work:
-
-```latex
-\keywords{alignment research \and machine learning \and AI safety}
-```
-
-Keywords are especially important for arXiv submissions and are displayed in all modes.
-
-### 5. Add References
-
-**Managing your bibliography:**
-
-We recommend using reference management tools to organize your citations:
-
-- **[Zotero](https://www.zotero.org/)** - For reports with many references (10+). Free, open-source reference manager with browser extensions for easy citation capture. Exports to BibTeX format.
-- **[ZoteroBib](https://zbib.org/)** - For reports with few references (under 10). Quick online tool that generates BibTeX entries from URLs, DOIs, or ISBNs.
-
-Both export to BibTeX format, which you can paste directly into `references.bib`.
-
-**Manual BibTeX entries:**
-
-If you prefer to write entries manually, edit `references.bib`:
-
-```bibtex
-@article{example,
-  author  = {Last, First},
-  title   = {Paper Title},
-  journal = {Journal Name},
-  year    = {2024}
-}
-```
-
-Cite in text with `\cite{example}`.
-
-### 6. Add Figures
-
-Place figures in the `figures/` directory and include them:
-
-```latex
-\begin{figure}[htbp]
-  \centering
-  \includegraphics[width=0.7\textwidth]{figures/your-figure.pdf}
-  \caption{Your caption here.}
-  \label{fig:yourlabel}
-\end{figure}
-```
-
-Reference with `\cref{fig:yourlabel}` or `\ref{fig:yourlabel}`.
-
-## Converting to arXiv Preprint
-
-If you plan to publish your work as a preprint on arXiv, here's what you need to know:
-
-### Template-Specific Steps
-
-1. **Switch to arxiv mode:**
-   ```latex
-   \documentclass[arxiv]{sparreport}
-   ```
-   This removes SPAR branding and optimizes formatting for arXiv.
-
-2. **Generate the .bbl file:**
-
-   arXiv requires the compiled bibliography file (`.bbl`) instead of your `.bib` file.
-
-   **On Overleaf:**
-   - Compile your document at least once
-   - Click "Logs and output files" (next to Recompile button)
-   - Scroll to "Other logs & files"
-   - Download `report.bbl`
-
-   **For local compilation:**
-   ```bash
-   latexmk -pdf report.tex
-   # The report.bbl file will be created in your directory
-   ```
-
-3. **Files to submit:**
-   - `sparreport.cls` (template class file)
-   - `report.tex` (your main file)
-   - `report.bbl` (generated bibliography)
-   - All figure files from `figures/` directory
-   - **Do NOT include:** `references.bib`, auxiliary files (`.aux`, `.log`, etc.), or your PDF
-
-### Official arXiv Documentation
-
-For complete submission instructions, please refer to the official arXiv documentation:
-
-- **[Submission Guidelines](https://info.arxiv.org/help/submit/index.html)** - Overview of the submission process
-- **[TeX Submissions](https://info.arxiv.org/help/submit_tex.html)** - Detailed instructions for LaTeX/TeX submissions
-- **[LaTeX Best Practices](https://info.arxiv.org/help/submit_latex_best_practices.html)** - Best practices for successful HTML paper generation
-
-**Template compatibility notes:**
-- This template is compatible with arXiv's pdflatex processor
-- Uses TeX Live 2023+ (arXiv requirement)
-- Pins `array` package to version 2016-10-06 for compatibility
-
-## Local Setup
-
-### Prerequisites
-
-- A TeX distribution (TeX Live 2023+ recommended)
-- pdflatex compiler
-- bibtex (for bibliography)
-- latexmk (for automated compilation)
-
-### Installation Options
-
-**Option 1: Using devenv** (recommended for Nix users)
-
-If you have [Nix](https://nixos.org/download/) and [devenv](https://devenv.sh/) installed:
-
-```bash
-# Enter the development shell
-devenv shell
-
-# This provides convenient build scripts:
-build report.tex         # Build with automatic bibliography handling
-watch report.tex         # Watch mode (recompile on changes)
-clean report.tex         # Clean auxiliary files
-```
-
-**Option 2: Using latexmk directly**
-
-Install TeX Live, then use latexmk:
-
-```bash
-# Full compilation (handles bibliography, reruns automatically)
-latexmk -pdf report.tex
-
-# Watch mode (recompile on changes)
-latexmk -pdf -pvc report.tex
-
-# Clean auxiliary files
-latexmk -c report.tex
-```
-
-**Option 3: Manual compilation**
-
-```bash
-# Full compilation sequence for bibliography
-pdflatex report.tex
-bibtex report
-pdflatex report.tex
-pdflatex report.tex
-```
-
-### Local Troubleshooting
-
-**Bibliography not appearing:**
-```bash
-# Make sure to run the full compilation sequence
-latexmk -pdf report.tex
-# Or manually:
-pdflatex report.tex && bibtex report && pdflatex report.tex && pdflatex report.tex
-```
-
-**Package version conflicts:**
-- Make sure you're using TeX Live 2023 or later
-- The template pins `array` package to version 2016-10-06 for arXiv compatibility
-
-## Documentation
-
-For issues with:
-- **Template**: Check this README and example files
-- **LaTeX**: See [Overleaf documentation](https://www.overleaf.com/learn)
-- **arXiv**: See [arXiv TeX Submissions](https://info.arxiv.org/help/submit_tex.html) and [Submission Guidelines](https://info.arxiv.org/help/submit/index.html)
+The root-level `report.tex`, `report.pdf` and example files belong to the original SPAR template.
